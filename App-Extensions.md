@@ -28,5 +28,5 @@ The above `post_install` hook will define the macro `MSS_APP_EXTENSIONS=1` for e
 1. In Xcode, click on your Project
 2. Click on the Target for your App Extension
 3. Click **Build Settings**
-4. Find (or search) **Preprocessor Macros** under `Apple LLVM 6.0 - Preprocessing`
+4. Find (or search) **Preprocessor Macros**
 5. For all build configurations (Debug & Release) add the macro: `MSS_APP_EXTENSIONS=1`
